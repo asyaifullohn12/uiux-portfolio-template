@@ -3,7 +3,7 @@ name: Publish template demo
 on:
   push:
     branches: [main]
-    paths-ignore: ['README*.md', 'LICENSE']
+    paths-ignore: ['README*.md', 'LICENSE', 'docs/**']
   workflow_dispatch:
 
 concurrency:
