@@ -6,6 +6,12 @@
 
 Template portofolio dua bahasa dengan HTML, CSS, JavaScript, dan Node.js. Tersedia galeri proyek interaktif, detail proyek layar penuh, riwayat pengalaman, serta tema terang dan gelap.
 
+## Pratinjau
+
+| Desktop · 1440 × 900 | Mobile · 390 × 844 |
+| --- | --- |
+| <img src="docs/screenshots/desktop.jpg" width="640" alt="Tampilan desktop profil contoh Alex Morgan"> | <img src="docs/screenshots/mobile.jpg" width="230" alt="Tampilan mobile profil contoh Alex Morgan"> |
+
 ## Jalankan secara lokal
 
 Siapkan Git dan Node.js versi 22.12 atau lebih baru.
