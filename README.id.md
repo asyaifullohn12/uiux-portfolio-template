@@ -12,6 +12,10 @@ Template portofolio dua bahasa dengan HTML, CSS, JavaScript, dan Node.js. Tersed
 | --- | --- |
 | <img src="docs/screenshots/desktop.jpg" width="640" alt="Tampilan desktop profil contoh Alex Morgan"> | <img src="docs/screenshots/mobile.jpg" width="230" alt="Tampilan mobile profil contoh Alex Morgan"> |
 
+### Transisi dari hero ke proyek
+
+![Kartu SIATS membesar saat demo Alex Morgan bergulir ke Proyek Pilihan](docs/screenshots/hero-to-projects.gif)
+
 ## Jalankan secara lokal
 
 Siapkan Git dan Node.js versi 22.12 atau lebih baru.

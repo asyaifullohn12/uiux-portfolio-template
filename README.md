@@ -12,6 +12,10 @@ A bilingual portfolio built with HTML, CSS, vanilla JavaScript, and Node.js. It 
 | --- | --- |
 | <img src="docs/screenshots/desktop.jpg" width="640" alt="Desktop preview of the Alex Morgan sample profile"> | <img src="docs/screenshots/mobile.jpg" width="230" alt="Mobile preview of the Alex Morgan sample profile"> |
 
+### Hero-to-projects transition
+
+![The SIATS card expands as the Alex Morgan demo scrolls to Selected Projects](docs/screenshots/hero-to-projects.gif)
+
 ## Run locally
 
 Install Git and Node.js 22.12 or newer.
