@@ -1,5 +1,7 @@
 # UI/UX Portfolio Template
 
+[View live demo](https://asyaifullohn12.github.io/uiux-portfolio-template/)
+
 **English** · [Bahasa Indonesia](README.id.md)
 
 A bilingual portfolio built with HTML, CSS, vanilla JavaScript, and Node.js. It includes a scroll-driven gallery, full-screen project details, a career timeline, and light and dark themes.
