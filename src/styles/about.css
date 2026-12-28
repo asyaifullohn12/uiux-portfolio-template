@@ -1,0 +1,84 @@
+  .profile{row-gap:clamp(32px,5vw,66px);padding-bottom:clamp(42px,6vw,80px)}
+  .resume{grid-column:1/-1;min-width:0}
+  .fold{border-top:1px solid var(--rule)}
+  .fold:last-child{border-bottom:1px solid var(--rule)}
+  .fold h3 button{
+    display:flex;align-items:center;justify-content:space-between;text-align:left;width:100%;
+    padding:24px 2px;gap:16px;font-size:clamp(20px,2.2vw,29px);letter-spacing:-.04em;
+    line-height:1.22;scroll-margin-block:110px
+  }
+  .fold .icon{width:22px;height:22px;color:var(--muted);transition:transform .38s var(--ease),color .25s}
+  .fold h3 button:hover .icon,.fold h3 button:focus-visible .icon{color:white}
+  .fold [aria-expanded=true] .icon{transform:rotate(45deg)}
+  .fold-body{display:grid;grid-template-rows:1fr;opacity:1;transition:grid-template-rows .44s var(--ease),opacity .3s}
+  .fold-body[inert]{grid-template-rows:0fr;opacity:0}
+  .fold-body>div{min-height:0;overflow:hidden}
+  .fold dl{margin:0;padding:0 0 18px}
+  .fold dl>div{display:grid;grid-template-columns:32% 1fr;column-gap:9%;padding:17px 2px}
+  .fold dl>div+div{border-top:1px solid #252527}
+  .fold dt{white-space:pre-line;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .fold dd{margin:0;letter-spacing:-.015em}
+  .fold strong{font-weight:500;font-size:clamp(16px,1.5vw,20px);line-height:1.35}
+  .fold p{margin-top:4px;color:var(--muted);font-size:15px;max-width:57ch}
+  .career-links{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:7px}
+  .career-links .certificate-link{gap:5px;color:#c5c5ca;font-size:13px;min-height:34px;margin-block:-4px;transition:color .2s}
+  .career-links .certificate-link:is(:hover,:focus-visible){color:white}
+  .career-links .certificate-link .icon{width:14px;height:14px}
+  .certificate-link{display:inline-flex;align-items:center;gap:8px;padding-block:6px;margin-block:-6px}
+  .certificate-link .icon{width:16px;height:16px;color:var(--muted);transition:transform .25s var(--ease),color .2s}
+  .certificate-link:is(:hover,:focus-visible) .icon{transform:translate(2px,-2px);color:white}
+  :is(#career,#study) dl{--axis:calc(28% + 32px);--dot-y:11px;padding:12px 0 36px}
+  :is(#career,#study) dl>div{
+    position:relative;grid-template-columns:28% minmax(0,1fr);column-gap:64px;
+    padding:0 0 34px;border:0
+  }
+  :is(#career,#study) dl>div:last-child{padding-bottom:0}
+  :is(#career,#study) dl>div:not(:last-child)::before{
+    content:"";position:absolute;left:var(--axis);top:var(--dot-y);
+    height:100%;width:1px;background:#444448
+  }
+  :is(#career,#study) dl>div::after{
+    content:"";position:absolute;left:calc(var(--axis) - 4px);top:calc(var(--dot-y) - 4px);
+    width:9px;height:9px;border-radius:50%;background:#99999f;box-shadow:0 0 0 4px var(--page)
+  }
+  :is(#career,#study) dl>div:first-child::after{background:var(--ink);box-shadow:0 0 0 3px var(--page),0 0 0 4px #626267}
+  :is(#career,#study) dt{text-align:right}
+  :is(#career,#study) strong{display:block}
+  @media(max-width:660px){
+    .fold h3 button{padding-block:20px}
+    .fold dl>div{grid-template-columns:1fr;row-gap:6px}
+    .fold dt{font-size:13px}
+    :is(#career,#study) dl{--axis:9px;--dot-y:10px;padding:8px 0 28px}
+    :is(#career,#study) dl>div{grid-template-columns:minmax(0,1fr);padding:0 0 28px 34px;row-gap:5px}
+    :is(#career,#study) dt{text-align:left}
+  }
+  #skills dl>div{grid-template-columns:17% minmax(0,1fr);column-gap:3%;padding:20px 2px 26px}
+  #skills dt{padding-top:6px;font-size:15px}
+  .skill-tags,.tool-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
+  .skill-tags{gap:9px 8px}
+  .skill-tags li{font-size:14px;line-height:1.4;padding:7px 14px;background:#1b1b1d;
+    color:#dedee2;border:1px solid #37373a;border-radius:50px}
+  .tool-list{gap:clamp(8px,1.4vw,18px)}
+  .tool-list button{position:relative;display:grid;place-items:center;width:44px;height:44px;
+    border-radius:12px;background:#232325;border:1px solid #404044;color:#e9e9eb;
+    transition:background .2s,border-color .2s}
+  .tool-list svg{width:36px;height:36px;transition:transform .3s var(--ease)}
+  .tool-list button span{
+    position:absolute;bottom:calc(100% + 9px);left:50%;transform:translate(-50%,4px);
+    font-size:12px;line-height:1.4;white-space:nowrap;color:white;background:#303033;
+    padding:5px 10px;border-radius:7px;border:1px solid #505054;
+    opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s,transform .22s var(--ease),visibility 0s .16s
+  }
+  .tool-list button:is(:focus-visible,.show-name){background:#333336;border-color:#707074}
+  .tool-list button:is(:focus-visible,.show-name) svg{transform:scale(1.08)}
+  .tool-list button:is(:focus-visible,.show-name):not(.dismissed) span{
+    opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s
+  }
+  @media(max-width:660px){
+    #skills dl>div{grid-template-columns:1fr;gap:15px;padding:12px 0 22px}
+    .skill-tags li{font-size:13px;padding:6px 11px}
+    .tool-list{gap:8px}
+    .tool-list svg{width:32px;height:32px}
+    .tool-list li:first-child span{left:70%}
+    .tool-list li:last-child span{left:15%}
+  }

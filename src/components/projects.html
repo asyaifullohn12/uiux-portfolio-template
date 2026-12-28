@@ -1,0 +1,29 @@
+      <section class="projects" aria-labelledby="selection">
+        <div class="section-head">
+          <h2 id="selection" data-t="selection">Selected projects</h2>
+          <div class="project-tools">
+            <span id="counter">01/04</span>
+            <button type="button" aria-haspopup="dialog" id="browse"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span data-t="all">All projects</span>
+            </button>
+          </div>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="deck stacked">
+            <!-- Illustrative concepts until project materials arrive. -->
+
+{{covers}}
+          </div>
+        </div>
+        <div class="caption">
+          <div class="project-title">
+            <h3 aria-live="polite" aria-atomic="true" id="active-name">{{firstProject}}</h3>
+          </div>
+          <button type="button" class="link" aria-haspopup="dialog" id="details">
+            <span data-t="detail">View details</span><svg class="icon diag" aria-hidden="true"><use href="#diagonal"/></svg>
+          </button>
+        </div>
+      </section>
+      <div class="rule" aria-hidden="true"></div>
+      <div class="sweep" aria-hidden="true"></div>
+    </div>
+  </div>

@@ -1,0 +1,69 @@
+  .dock-anchor{
+    position:fixed;z-index:14;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;
+    transform:translateX(-50%);transition:transform .4s var(--ease),opacity .25s ease
+  }
+  .dock-anchor[inert],html:has(dialog[open]) .dock-anchor{
+    opacity:0;transform:translate(-50%,calc(100% + 40px));pointer-events:none
+  }
+  .quick-contact{
+    display:flex;align-items:center;gap:4px;padding:4px 6px;border-radius:40px;
+    background:linear-gradient(165deg,#ffffff12,transparent 70%),rgb(35 35 38 / .72);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);
+    border:1px solid #ffffff30;box-shadow:inset 0 1px 0 #ffffff14,0 8px 26px #0005
+  }
+  .quick-contact a:not(.button){
+    display:grid;place-items:center;width:44px;height:44px;border-radius:50%;position:relative;
+    transition:background .22s,transform .28s var(--ease)
+  }
+  .quick-contact .icon{width:22px;height:22px}
+  .quick-contact a:not(.button):is(:hover,:focus-visible){background:#ffffff1a;transform:translateY(-1px)}
+  .quick-contact a:not(.button):active{transform:scale(.94)}
+  .quick-contact a:not(.button)::after{
+    content:attr(aria-label);position:absolute;bottom:calc(100% + 13px);white-space:nowrap;
+    background:#303033;color:white;border:1px solid #ffffff1f;border-radius:8px;font-size:12px;
+    padding:5px 10px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s;pointer-events:none
+  }
+  .quick-contact a:not(.button):is(:hover,:focus-visible)::after{opacity:1;transform:none}
+  .end{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+  .projects:has(.multiline){padding-bottom:84px}
+  @media(max-width:820px),(max-height:610px){
+    .projects{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+  }
+  @media(prefers-reduced-motion:no-preference){
+    .nav{animation:navEnter .72s var(--ease) backwards}
+    @keyframes navEnter{
+      from{opacity:0;translate:0 calc(-100% - var(--bar-top))}
+      to{opacity:1;translate:0 0}
+    }
+    .intro-content > *{animation:heroEnter .61s var(--ease) backwards}
+    .intro-content h1{animation-delay:.14s}
+    .intro-content .lead{animation-delay:.28s}
+    .intro-content .button{animation-delay:.42s}
+    @keyframes heroEnter{
+      from{opacity:0;translate:0 16px}
+      to{opacity:1;translate:0 0}
+    }
+    .deck.entering .preview{
+      animation:cardEnter .65s var(--ease) backwards;
+      transition:none;
+    }
+    .deck.entering .preview:nth-child(4){animation-delay:.57s}
+    .deck.entering .preview:nth-child(3){animation-delay:.66s}
+    .deck.entering .preview:nth-child(2){animation-delay:.75s}
+    .deck.entering .preview:first-child{animation-delay:.84s}
+    @keyframes cardEnter{
+      from{opacity:0;translate:0 36px;pointer-events:none}
+      70%{pointer-events:none}
+      to{opacity:1;translate:0 0;pointer-events:all}
+    }
+    dialog[open]{animation:arrive .26s var(--ease) both}
+    dialog.certificate-open[open]{animation:certEnter .36s cubic-bezier(.2,.8,.2,1) both}
+    dialog.certificate-open[open]::backdrop{animation:certShade .3s ease-out both}
+    dialog.certificate-open[open].leaving{animation:certExit .22s ease-in both;pointer-events:none}
+    dialog.certificate-open[open].leaving::backdrop{animation:certShade .22s ease-in reverse both}
+    @keyframes certEnter{from{opacity:0;transform:translateY(14px) scale(.975)}to{opacity:1;transform:none}}
+    @keyframes certExit{to{opacity:0;transform:translateY(9px) scale(.985)}}
+    @keyframes certShade{from{opacity:0}to{opacity:1}}
+    @keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}

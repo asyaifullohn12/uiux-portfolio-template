@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#f1f6fe"/><rect x="0" y="0" width="1000" height="72" rx="0" fill="#fff"/>
+<path d="M34 48 49 21 64 48H55L49 37 43 48Z" fill="#034694"/><text x="71" y="45" font-size="23" fill="#0b244b" font-weight="800">SIATS</text>
+<text x="270" y="42" font-size="15" fill="#526985" font-weight="500">Overview</text>
+<text x="388" y="42" font-size="15" fill="#034694" font-weight="700">Schedule</text>
+<text x="509" y="42" font-size="15" fill="#526985" font-weight="500">Courses</text>
+<text x="616" y="42" font-size="15" fill="#526985" font-weight="500">Grades</text>
+<rect x="386" y="69" width="73" height="3" rx="1" fill="#034694"/><rect x="923" y="16" width="40" height="40" rx="20" fill="#034694"/><text x="933" y="41" font-size="14" fill="#fff" font-weight="700">AN</text><text x="799" y="42" font-size="14" fill="#526985" font-weight="500">Student portal</text>
+<text x="38" y="126" font-size="29" fill="#0b244b" font-weight="700">Weekly schedule</text><text x="39" y="153" font-size="15" fill="#526985" font-weight="500">Semester 5   /   14 – 18 September 2026</text>
+<rect x="787" y="102" width="175" height="40" rx="20" fill="#fff"/><text x="806" y="127" font-size="16" fill="#034694" font-weight="600">‹     This week      ›</text>
+<rect x="38" y="180" width="924" height="350" rx="16" fill="#fff"/><text x="138" y="213" font-size="15" fill="#034694" font-weight="700">Mon 14</text>
+<text x="303" y="213" font-size="15" fill="#526985" font-weight="700">Tue 15</text>
+<text x="468" y="213" font-size="15" fill="#526985" font-weight="700">Wed 16</text>
+<text x="633" y="213" font-size="15" fill="#526985" font-weight="700">Thu 17</text>
+<text x="798" y="213" font-size="15" fill="#526985" font-weight="700">Fri 18</text><text x="55" y="263" font-size="13" fill="#526985" font-weight="500">08:00</text><rect x="52" y="228" width="890" height="1" rx="0" fill="#e6edf6"/>
+<text x="55" y="335" font-size="13" fill="#526985" font-weight="500">10:00</text><rect x="52" y="300" width="890" height="1" rx="0" fill="#e6edf6"/>
+<text x="55" y="407" font-size="13" fill="#526985" font-weight="500">13:00</text><rect x="52" y="372" width="890" height="1" rx="0" fill="#e6edf6"/>
+<text x="55" y="479" font-size="13" fill="#526985" font-weight="500">15:00</text><rect x="52" y="444" width="890" height="1" rx="0" fill="#e6edf6"/><rect x="116" y="234" width="156" height="60" rx="9" fill="#034694"/><text x="126" y="258" font-size="13" fill="#fff" font-weight="700">Interaction Design</text><text x="126" y="278" font-size="12" fill="#fff" font-weight="500">Room A2</text>
+<rect x="116" y="306" width="156" height="60" rx="9" fill="#e0f6f2"/><text x="126" y="330" font-size="13" fill="#0b244b" font-weight="700">Web Programming</text><text x="126" y="350" font-size="12" fill="#526985" font-weight="500">Lab 03</text>
+<rect x="116" y="378" width="156" height="60" rx="9" fill="#eeeaff"/><text x="126" y="402" font-size="13" fill="#0b244b" font-weight="700">Data Structures</text><text x="126" y="422" font-size="12" fill="#526985" font-weight="500">Room B1</text>
+<rect x="281" y="306" width="156" height="60" rx="9" fill="#e0f6f2"/><text x="291" y="330" font-size="13" fill="#0b244b" font-weight="700">Statistics</text><text x="291" y="350" font-size="12" fill="#526985" font-weight="500">Room C3</text>
+<rect x="281" y="450" width="156" height="60" rx="9" fill="#e3eeff"/><text x="291" y="474" font-size="13" fill="#0b244b" font-weight="700">Computer Networks</text><text x="291" y="494" font-size="12" fill="#526985" font-weight="500">Lab 02</text>
+<rect x="446" y="234" width="156" height="60" rx="9" fill="#e3eeff"/><text x="456" y="258" font-size="13" fill="#0b244b" font-weight="700">Database Systems</text><text x="456" y="278" font-size="12" fill="#526985" font-weight="500">Lab 01</text>
+<rect x="446" y="378" width="156" height="60" rx="9" fill="#eeeaff"/><text x="456" y="402" font-size="13" fill="#0b244b" font-weight="700">Web Programming</text><text x="456" y="422" font-size="12" fill="#526985" font-weight="500">Lab 03</text>
+<rect x="611" y="306" width="156" height="60" rx="9" fill="#e0f6f2"/><text x="621" y="330" font-size="13" fill="#0b244b" font-weight="700">Interaction Design</text><text x="621" y="350" font-size="12" fill="#526985" font-weight="500">Room A2</text>
+<rect x="611" y="378" width="156" height="60" rx="9" fill="#eeeaff"/><text x="621" y="402" font-size="13" fill="#0b244b" font-weight="700">Software Design</text><text x="621" y="422" font-size="12" fill="#526985" font-weight="500">Room A1</text>
+<rect x="776" y="234" width="156" height="60" rx="9" fill="#e3eeff"/><text x="786" y="258" font-size="13" fill="#0b244b" font-weight="700">Data Structures</text><text x="786" y="278" font-size="12" fill="#526985" font-weight="500">Room B1</text>
+</svg>

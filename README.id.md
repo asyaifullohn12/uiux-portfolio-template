@@ -1,0 +1,36 @@
+# Template Portofolio UI/UX
+
+[English](README.md) · **Bahasa Indonesia**
+
+Template portofolio dua bahasa dengan HTML, CSS, JavaScript, dan Node.js. Tersedia galeri proyek interaktif, detail proyek layar penuh, riwayat pengalaman, serta tema terang dan gelap.
+
+## Jalankan secara lokal
+
+Siapkan Git dan Node.js versi 22.12 atau lebih baru.
+
+```sh
+git clone https://github.com/asyaifullohn12/uiux-portfolio-template.git
+cd uiux-portfolio-template
+npm ci
+npm run dev
+```
+
+Buka [localhost:4173](http://127.0.0.1:4173/). Setelah mengubah file di `src/`, tunggu build selesai lalu muat ulang halaman.
+
+## Sesuaikan isi
+
+- Ubah nama, email, dan tautan sosial di [profile.json](src/data/profile.json).
+- Ubah narasi dan label di [en.json](src/locales/en.json) dan [id.json](src/locales/id.json). Jaga agar nama kunci di kedua file tetap sama.
+- Ubah pengalaman dan pendidikan di [about.html](src/components/about.html) dan kedua file bahasa.
+- Ubah proyek di [projects.json](src/data/projects.json) dan [folder aset](src/assets/projects/). Pertahankan tepat empat proyek berstatus `published` dengan `featured: true`. Isi `liveUrl` dengan HTTPS atau `null`.
+- Ganti avatar dan potret di [folder profil](src/assets/profile/). Avatar minimal 859 × 668 piksel agar area potong favicon sesuai.
+
+Ganti atau hapus tautan kontak contoh sebelum publikasi.
+
+## Uji dan publikasikan
+
+Jalankan `npm test`, lalu `npm run release -- --no-whatsapp` untuk membuat paket Cloudflare Pages. Periksa hasilnya dengan `npm run preview:release`. Unggah isi folder `cloudflare/` beserta `_headers` ke proyek Pages Anda. Rilis memberi instruksi `noindex` kepada mesin pencari.
+
+## Lisensi
+
+[Lisensi MIT](LICENSE) berlaku untuk kode sumber dan konfigurasi asli. Foto, ilustrasi, konten demo, dan merek pihak ketiga berada di luar cakupan lisensi kode. Ganti aset contoh sebelum menerbitkan situs Anda. Lisensi font tersedia di [fonts.css](src/styles/fonts.css).

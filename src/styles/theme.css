@@ -1,0 +1,67 @@
+  .theme-picker{position:relative;display:grid;place-items:center;width:40px;height:40px;margin-left:-15px;border-radius:50%}
+  .theme-picker .icon{grid-area:1/1;transition:opacity .25s,transform .4s var(--ease)}
+  .theme-picker:hover{background:#829acc25}
+  .theme-picker:focus-visible{outline:2px solid #478de6}
+  :root:not([data-theme=light]) .moon,[data-theme=light] .sun{opacity:0;transform:scale(.55) rotate(-60deg)}
+  @media(max-width:660px){.theme-picker{margin-left:-6px;width:36px}}
+  @media(max-width:430px){
+    .nav,.nav-items{gap:4px}
+    .nav{padding-inline:6px 2px}
+    nav a{padding-inline:5px}
+    nav a:last-child span{padding-inline:5px}
+    .languages button{width:34px}
+    .theme-picker{margin-left:-3px;width:32px}
+  }
+  @media(max-width:365px){
+    .nav{font-size:12px}
+    nav a{padding-inline:3px}
+    .languages button{width:30px}
+    .nav:not(.compact) .brand{min-width:27px}
+    .avatar{width:26px}
+  }
+  @media(prefers-reduced-motion:no-preference){
+    html,body{transition:background-color .32s,color .28s}
+  }
+  :root[data-theme=light]{
+    color-scheme:light;--page:#f8faff;--ink:#101d33;--muted:#485c77;--rule:#19385d25
+  }
+  [data-theme=light] :focus-visible{outline-color:#1261ba}
+  [data-theme=light] :is(.nav,.quick-contact,.to-top){
+    background:#ffffffdf;border-color:#173e7226;box-shadow:0 8px 28px #153f7417,inset 0 1px white
+  }
+  [data-theme=light] :is(nav a,.studio-meta,.contact .email,.channels a,.channels a::after,.career-links .certificate-link){color:var(--muted)}
+  [data-theme=light] :is(nav a:last-child span,.close:hover,.quick-contact a:not(.button):hover,.to-top:hover,.nav-more:hover){background:#e4efff;color:var(--hot);border-color:#b5ccef}
+  [data-theme=light] .languages button::before{transition:background-color .3s var(--ease),border-color .3s var(--ease)}
+  [data-theme=light] .languages button[aria-pressed=true]::before{background:#e4efff;border-color:#b5ccef}
+  [data-theme=light] .languages button:is(:hover,:focus-visible)::before{background:#d7e9ff;border-color:#99bff0}
+  [data-theme=light] .languages:before{background:var(--rule)}
+  [data-theme=light] :is(.greeting,.profile .lead strong,.contact .channels a:hover){color:var(--ink)}
+  [data-theme=light] :is(nav a:hover,nav a[aria-current],.section-label,#counter,#details,h1:after,.link:hover,.certificate-link .icon,.fold h3 button .icon,.profile-links .diag,.contact .email:hover,:is(#case-panel,#index-panel) .dialog-head p,.directory-sub){color:var(--hot)}
+  [data-theme=light] .hand{background:var(--hot)}
+  [data-theme=light] .scene{background:radial-gradient(ellipse at 79% 48%,#94c3ff50,transparent 56%)}
+  [data-theme=light] .hero:before{background-image:radial-gradient(#03469430 .85px,transparent 1px)}
+  [data-theme=light] :is(.preview,.lifted,.deck.sliding){outline-color:#153f742f;box-shadow:0 14px 32px #153f7426}
+  [data-theme=light] :is(.profile,.contact) h2 span:first-child{color:#5c708c}
+  [data-theme=light] :is(.profile-links .link,.skill-tags li,.contact .channels a,.tool-list button,dialog){
+    background:white;color:var(--ink);border-color:#cfddf0
+  }
+  [data-theme=light] :is(.profile-links .link:hover,.contact .channels a:is(:hover,:focus-visible),.tool-list button.show-name:not([aria-label="Adobe XD"])){border-color:#a5c1e3;background:#edf4ff}
+  [data-theme=light] .tool-list button:not(.show-name,:focus-visible) svg[fill] > [fill]{fill:#43546d}
+  [data-theme=light] .fold dl>div+div{border-color:var(--rule)}
+  [data-theme=light] #kontak{background:radial-gradient(ellipse at 92% 115%,#b7d8ff88,transparent 61%),#eef4fd}
+  [data-theme=light] dialog{box-shadow:0 26px 90px #17386230}
+  [data-theme=light] #directory [aria-current]>svg{border-color:var(--hot)}
+
+  /* Capture the final palette immediately so the circular edge stays crisp. */
+  html.theme-reveal,html.theme-reveal body,html.theme-reveal body *{transition-duration:0s!important}
+  .theme-reveal::view-transition-old(root),.theme-reveal::view-transition-new(root){
+    animation:none;mix-blend-mode:normal
+  }
+  .theme-reveal::view-transition-new(root){
+    animation:revealPalette .68s cubic-bezier(.4,0,.15,1) both
+  }
+  @keyframes revealPalette{
+    from{clip-path:circle(0 at var(--theme-origin))}
+    to{clip-path:circle(var(--theme-radius) at var(--theme-origin))}
+  }
+

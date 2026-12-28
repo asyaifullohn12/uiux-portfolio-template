@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-type="software">
+
+<head>
+<link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
+<meta charset="utf-8"><meta name="page-type" content="software"><meta name="site-kind" content="software">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0e16">
+<script type="text/javascript">
+  try {
+    const choice=localStorage.getItem('portfolio-theme');
+    if(choice==='light'||choice==='dark') document.documentElement.dataset.preference=choice;
+  } catch {}
+  if((document.documentElement.dataset.preference || (matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))==='light')
+    document.documentElement.dataset.theme='light';
+</script>
+<meta name="description" content="{{name}} · UI/UX Designer in Jakarta, Indonesia">
+<title>{{brand}} · UI/UX Designer</title>
+<link rel="stylesheet" href="./site.css">
+<script type="module" src="./scripts/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 5-4 3 3 5-6 5 6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M12 21V3m7 7-7-7-7 7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#proyek" data-t="skip">Skip to projects</a>

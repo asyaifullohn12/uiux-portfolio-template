@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#f1f6fe"/><rect x="0" y="0" width="1000" height="72" rx="0" fill="#fff"/>
+<path d="M34 48 49 21 64 48H55L49 37 43 48Z" fill="#034694"/><text x="71" y="45" font-size="23" fill="#0b244b" font-weight="800">SIATS</text>
+<text x="270" y="42" font-size="15" fill="#034694" font-weight="700">Overview</text>
+<text x="388" y="42" font-size="15" fill="#526985" font-weight="500">Schedule</text>
+<text x="509" y="42" font-size="15" fill="#526985" font-weight="500">Courses</text>
+<text x="616" y="42" font-size="15" fill="#526985" font-weight="500">Grades</text>
+<rect x="268" y="69" width="73" height="3" rx="1" fill="#034694"/><rect x="923" y="16" width="40" height="40" rx="20" fill="#034694"/><text x="933" y="41" font-size="14" fill="#fff" font-weight="700">AN</text><text x="799" y="42" font-size="14" fill="#526985" font-weight="500">Student portal</text>
+<text x="38" y="126" font-size="29" fill="#0b244b" font-weight="700">Welcome back, Alex</text><text x="39" y="153" font-size="15" fill="#526985" font-weight="500">Monday, 14 September 2026</text>
+<rect x="787" y="102" width="175" height="40" rx="20" fill="#fff"/><text x="806" y="127" font-size="16" fill="#034694" font-weight="600">Semester 5        ⌄</text>
+<rect x="38" y="184" width="298" height="110" rx="15" fill="#034694"/><text x="58" y="216" font-size="15" fill="#fff" font-weight="500">Semester credits</text><text x="58" y="268" font-size="34" fill="#fff" font-weight="700">20 / 24</text><rect x="209" y="252" width="7" height="14" rx="3" fill="#629ef4"/>
+<rect x="221" y="242" width="7" height="24" rx="3" fill="#629ef4"/>
+<rect x="233" y="247" width="7" height="19" rx="3" fill="#629ef4"/>
+<rect x="245" y="231" width="7" height="35" rx="3" fill="#629ef4"/>
+<rect x="257" y="239" width="7" height="27" rx="3" fill="#629ef4"/>
+<rect x="269" y="226" width="7" height="40" rx="3" fill="#629ef4"/>
+<rect x="281" y="217" width="7" height="49" rx="3" fill="#629ef4"/>
+<rect x="293" y="224" width="7" height="42" rx="3" fill="#629ef4"/>
+<rect x="305" y="211" width="7" height="55" rx="3" fill="#629ef4"/>
+<rect x="351" y="184" width="298" height="110" rx="15" fill="#fff"/><text x="371" y="216" font-size="15" fill="#526985" font-weight="500">Courses</text><text x="371" y="268" font-size="34" fill="#0b244b" font-weight="700">7</text><rect x="522" y="252" width="7" height="14" rx="3" fill="#9ac7ff"/>
+<rect x="534" y="242" width="7" height="24" rx="3" fill="#9ac7ff"/>
+<rect x="546" y="247" width="7" height="19" rx="3" fill="#9ac7ff"/>
+<rect x="558" y="231" width="7" height="35" rx="3" fill="#9ac7ff"/>
+<rect x="570" y="239" width="7" height="27" rx="3" fill="#9ac7ff"/>
+<rect x="582" y="226" width="7" height="40" rx="3" fill="#9ac7ff"/>
+<rect x="594" y="217" width="7" height="49" rx="3" fill="#9ac7ff"/>
+<rect x="606" y="224" width="7" height="42" rx="3" fill="#9ac7ff"/>
+<rect x="618" y="211" width="7" height="55" rx="3" fill="#9ac7ff"/>
+<rect x="664" y="184" width="298" height="110" rx="15" fill="#fff"/><text x="684" y="216" font-size="15" fill="#526985" font-weight="500">Attendance</text><text x="684" y="268" font-size="34" fill="#0b244b" font-weight="700">96%</text><rect x="835" y="252" width="7" height="14" rx="3" fill="#9ac7ff"/>
+<rect x="847" y="242" width="7" height="24" rx="3" fill="#9ac7ff"/>
+<rect x="859" y="247" width="7" height="19" rx="3" fill="#9ac7ff"/>
+<rect x="871" y="231" width="7" height="35" rx="3" fill="#9ac7ff"/>
+<rect x="883" y="239" width="7" height="27" rx="3" fill="#9ac7ff"/>
+<rect x="895" y="226" width="7" height="40" rx="3" fill="#9ac7ff"/>
+<rect x="907" y="217" width="7" height="49" rx="3" fill="#9ac7ff"/>
+<rect x="919" y="224" width="7" height="42" rx="3" fill="#9ac7ff"/>
+<rect x="931" y="211" width="7" height="55" rx="3" fill="#9ac7ff"/><rect x="38" y="315" width="573" height="215" rx="16" fill="#fff"/><text x="59" y="350" font-size="19" fill="#0b244b" font-weight="700">Today’s classes</text><text x="482" y="349" font-size="14" fill="#034694" font-weight="600">Full schedule ↗</text><rect x="59" y="369" width="65" height="30" rx="8" fill="#f1f6fe"/><text x="72" y="389" font-size="14" fill="#034694" font-weight="700">08:00</text><text x="141" y="389" font-size="16" fill="#0b244b" font-weight="600">Interaction Design</text><text x="495" y="389" font-size="14" fill="#526985" font-weight="500">Room A2</text>
+<rect x="59" y="422" width="65" height="30" rx="8" fill="#f1f6fe"/><text x="72" y="442" font-size="14" fill="#034694" font-weight="700">10:00</text><text x="141" y="442" font-size="16" fill="#0b244b" font-weight="600">Web Programming</text><text x="495" y="442" font-size="14" fill="#526985" font-weight="500">Lab 03</text>
+<rect x="59" y="475" width="65" height="30" rx="8" fill="#f1f6fe"/><text x="72" y="495" font-size="14" fill="#034694" font-weight="700">13:00</text><text x="141" y="495" font-size="16" fill="#0b244b" font-weight="600">Data Structures</text><text x="495" y="495" font-size="14" fill="#526985" font-weight="500">Room B1</text><rect x="631" y="315" width="331" height="215" rx="16" fill="#fff"/><text x="653" y="350" font-size="19" fill="#0b244b" font-weight="700">Semester progress</text><circle cx="722" cy="438" r="52" fill="none" stroke="#e2edff" stroke-width="13"/><circle cx="722" cy="438" r="52" fill="none" stroke="#034694" stroke-width="13" stroke-linecap="round" stroke-dasharray="204 340" transform="rotate(-90 722 438)"/><text x="699" y="445" font-size="23" fill="#034694" font-weight="700">63%</text><text x="803" y="432" font-size="22" fill="#0b244b" font-weight="700">10 of 16</text><text x="803" y="457" font-size="15" fill="#526985" font-weight="500">weeks complete</text>
+</svg>

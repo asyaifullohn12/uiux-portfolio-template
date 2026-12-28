@@ -1,0 +1,68 @@
+<footer id="kontak">
+  <div class="contact">
+    <div>
+      <p class="section-label" data-t="contact">Contact</p>
+      <h2 class="contact-title"><span data-t="inviteFirst">Need a UI/UX designer</span> <span data-t="inviteSecond">for your project?</span></h2>
+      <div class="contact-actions">
+        <a class="button" id="project-chat" data-project-chat aria-description="WhatsApp" href="https://wa.me/{{whatsapp}}" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2.3 21.8 3.7 17A9.65 9.65 0 1 1 7.2 20.5Z"/>
+          <path stroke="none" fill="currentColor" d="M8.5 6.7c.4 0 .6.1.8.5l1 2.3c.1.3 0 .5-.1.7l-.8 1c-.2.2-.1.4 0 .6a8.3 8.3 0 0 0 3.8 3.2c.3.1.5.1.7-.1l1-1.3c.2-.3.4-.3.7-.2l2.2 1.1c.3.1.4.3.3.8-.2 1.4-1.6 2.3-2.9 2.3-1.4 0-4.1-1.2-6-3.2-1.6-1.7-2.9-3.5-2.7-5.2.1-1.3 1-2.5 2-2.5Z"/>
+        </svg>
+          <span data-t="discuss">Discuss your project</span>
+        </a>
+        <a class="link email" href="mailto:{{email}}" data-email-link>
+          <span>{{email}}</span><svg class="icon diag" aria-hidden="true"><use href="#diagonal"/></svg>
+        </a>
+      </div>
+    </div>
+    <ul class="channels" data-label="channels">
+      <li><a aria-label="Instagram" href="{{instagram}}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="url(#contact-instagram)" aria-hidden="true">
+          <defs>
+            <linearGradient id="contact-instagram" gradientUnits="userSpaceOnUse" x1="4" y1="23" x2="19" y2="1">
+              <stop offset="0" style="--tone:#ffdc80"/>
+              <stop offset=".28" style="--tone:#f77737"/>
+              <stop offset=".58" style="--tone:#e1306c"/>
+              <stop offset="1" style="--tone:#833ab4"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#contact-instagram)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/></g><circle cx="18" cy="6.1" r="1.25"/></svg>
+      </a></li>
+      <li><a aria-label="Threads" href="{{threads}}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.05" aria-hidden="true">
+          <path d="M20.9 8.1C20 3.8 17 1.5 12 1.5 5.8 1.5 3 5.4 3 12s2.9 10.5 9 10.5c5 0 8.6-2.6 8.6-6.4 0-3.4-3.4-5.1-7.3-5.1-3 0-5.1 1.1-5.1 3.3 0 1.8 1.6 3 3.6 3 3.2 0 4.3-2.6 4.3-6.1 0-3.2-1.4-5-4.2-5-1.8 0-3.1.7-4 2.1"/>
+        </svg>
+      </a></li>
+      <li><a aria-label="Telegram" href="{{telegram}}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.3 10.7 20.6 3.4c1.3-.5 2 .1 1.7 1.7l-3 14.6c-.2 1.1-.9 1.6-2 1l-7.1-5.2c-.6-.4-.5-1 .1-1.6l7.1-6.6c.4-.4.1-.6-.4-.3L7.4 13c-.6.4-1 .4-1.7.2L2.3 12c-1.1-.3-1.1-.9 0-1.3Z"/></svg>
+      </a></li>
+    </ul>
+  </div>
+  <div class="dock-anchor" inert>
+    <div class="quick-contact" role="group" data-label="contact">
+      <a class="button" data-project-chat aria-description="WhatsApp" href="https://wa.me/{{whatsapp}}" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2.3 21.8 3.7 17A9.65 9.65 0 1 1 7.2 20.5Z"/>
+        <path stroke="none" fill="currentColor" d="M8.5 6.7c.4 0 .6.1.8.5l1 2.3c.1.3 0 .5-.1.7l-.8 1c-.2.2-.1.4 0 .6a8.3 8.3 0 0 0 3.8 3.2c.3.1.5.1.7-.1l1-1.3c.2-.3.4-.3.7-.2l2.2 1.1c.3.1.4.3.3.8-.2 1.4-1.6 2.3-2.9 2.3-1.4 0-4.1-1.2-6-3.2-1.6-1.7-2.9-3.5-2.7-5.2.1-1.3 1-2.5 2-2.5Z"/>
+      </svg>
+        <span data-t="discuss">Discuss your project</span>
+        <span class="dock-short" data-t="discussShort">Discuss project</span>
+      </a>
+      <a href="mailto:{{email}}" data-email-link data-label="sendMail">
+        <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="end">
+    <span>©&nbsp;<span id="year"></span> — <span class="footer-note" data-t="footerNote"></span></span>
+    <div class="end-links">
+      <a class="link" href="#proyek" data-t="projects">Projects</a>
+      <a class="link" href="#tentang" data-t="about">About</a>
+    </div>
+  </div>
+  <a class="to-top" href="#beranda" data-label="back" inert>
+    <svg class="icon up" aria-hidden="true"><use href="#back"/></svg>
+  </a>
+</footer>
+</div>

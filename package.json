@@ -1,0 +1,20 @@
+{
+  "name": "syaifulloh-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/server.js --dev",
+    "preview": "node scripts/server.js",
+    "test": "npm run build && node --experimental-vm-modules tests/gallery.cjs && node tests/content.js",
+    "release": "npm run build && node scripts/release.js",
+    "preview:release": "node scripts/server.js --release"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}

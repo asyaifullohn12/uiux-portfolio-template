@@ -1,0 +1,266 @@
+[
+  {
+    "name": "SIATS",
+    "cover": "siats.svg",
+    "coverLabel": {
+      "en": "Landing page",
+      "id": "Halaman utama"
+    },
+    "gallery": [
+      {
+        "file": "siats-dashboard.svg",
+        "en": "Student dashboard",
+        "id": "Dasbor mahasiswa"
+      },
+      {
+        "file": "siats-schedule.svg",
+        "en": "Weekly schedule",
+        "id": "Jadwal mingguan"
+      }
+    ],
+    "featured": true,
+    "en": {
+      "category": "Student portal",
+      "scope": [
+        "Web UI design",
+        "Sign-in flow",
+        "Landing page",
+        "Illustration"
+      ],
+      "challenge": "A student arriving just before class needs to check the schedule quickly. The first question on the public page is simple. Where do I sign in?",
+      "solution": "I placed Sign in in the header and Open portal beside the introduction. Both paths lead to the same starting point. The mountain illustration gives the portal a sense of place without competing with the text.",
+      "validation": "Ask a student to find the next class from the landing page. Note which entry point they choose and whether the two labels suggest different destinations."
+    },
+    "id": {
+      "category": "Portal mahasiswa",
+      "scope": [
+        "Desain antarmuka web",
+        "Alur masuk",
+        "Halaman utama",
+        "Ilustrasi"
+      ],
+      "challenge": "Menjelang kuliah, mahasiswa mungkin hanya punya waktu sebentar untuk mengecek jadwal. Begitu membuka situs, mereka perlu langsung tahu cara masuk ke portal.",
+      "solution": "Saya menempatkan tombol Sign in di bagian atas dan Open portal di dekat pengantar. Keduanya mengarah ke pintu masuk yang sama. Ilustrasi pegunungan memberi sentuhan khas Malang tanpa mengganggu keterbacaan teks.",
+      "validation": "Minta mahasiswa mencari jadwal kuliah berikutnya dari halaman awal. Amati tombol yang dipilih dan apakah mereka mengira kedua tombol mengarah ke halaman yang berbeda."
+    },
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Flux",
+    "cover": "flux.svg",
+    "featured": true,
+    "en": {
+      "category": "Finance dashboard",
+      "scope": [
+        "Dashboard design",
+        "Data visualization",
+        "Cash flow charts",
+        "Spending breakdown"
+      ],
+      "challenge": "A monthly balance alone cannot explain why there is less money available. Someone reviewing a budget needs to compare income and spending over the same period.",
+      "solution": "I grouped the three headline figures above the charts. The cash flow chart shows when a change happened, while the category breakdown helps explain where the money went.",
+      "validation": "Give someone a month with unusually high spending. Ask them to identify the largest expense category and explain its effect on the balance."
+    },
+    "id": {
+      "category": "Dasbor keuangan",
+      "scope": [
+        "Desain dasbor",
+        "Visualisasi data",
+        "Grafik arus kas",
+        "Rincian pengeluaran"
+      ],
+      "challenge": "Saat saldo berkurang, melihat angka akhirnya saja belum cukup. Pengguna perlu membandingkan pemasukan dan pengeluaran pada bulan yang sama untuk mencari penyebabnya.",
+      "solution": "Saya mengelompokkan saldo, pemasukan, dan pengeluaran di atas grafik. Grafik arus kas membantu pengguna melihat kapan saldo berubah, sementara rincian kategori menunjukkan ke mana uangnya digunakan.",
+      "validation": "Berikan contoh bulan dengan pengeluaran yang tinggi. Minta pengguna menemukan kategori pengeluaran terbesar dan menjelaskan pengaruhnya terhadap saldo."
+    },
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Forma",
+    "cover": "forma.svg",
+    "featured": true,
+    "en": {
+      "category": "Ceramics shop",
+      "scope": [
+        "E-commerce UI",
+        "Product gallery",
+        "Visual direction",
+        "Typography"
+      ],
+      "challenge": "A shopper can see the outline of a handmade vase online, but judging its finish and scale is harder. The first screen needs to help them decide which piece to explore.",
+      "solution": "I paired oversized product photography with a muted background. The simple type and generous spacing leave room to compare the curve of each vessel and the texture of the glaze.",
+      "validation": "Ask shoppers to choose a piece for a narrow shelf. Watch where they look for dimensions and whether a photo beside a familiar object would help them judge scale."
+    },
+    "id": {
+      "category": "Toko keramik",
+      "scope": [
+        "Antarmuka toko online",
+        "Galeri produk",
+        "Arahan visual",
+        "Tipografi"
+      ],
+      "challenge": "Saat membeli vas secara daring, pembeli bisa melihat bentuknya, tetapi sulit memperkirakan ukuran dan teksturnya. Halaman awal perlu membantu mereka memilih produk yang ingin dilihat lebih dekat.",
+      "solution": "Saya memadukan foto produk berukuran besar dengan latar berwarna lembut. Tipografi sederhana dan jarak antarproduk memberi ruang bagi pembeli untuk membandingkan lekuk vas dan tekstur glasirnya.",
+      "validation": "Minta pembeli memilih vas untuk rak yang sempit. Amati cara mereka mencari ukuran dan tanyakan apakah foto vas di samping benda sehari-hari membantu mereka membayangkan ukurannya."
+    },
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Freq",
+    "cover": "freq.svg",
+    "featured": true,
+    "en": {
+      "category": "Festival website",
+      "scope": [
+        "Event website",
+        "Schedule layout",
+        "Navigation",
+        "Ticket access"
+      ],
+      "challenge": "Before buying a ticket, visitors need to know who is playing and when. A visitor looking for one artist should be able to skip straight to the lineup.",
+      "solution": "I separated the lineup and schedule from the ticket action. The large graphic carries the visual identity of the festival while the navigation keeps each destination easy to scan.",
+      "validation": "Ask a visitor to find a favorite artist, confirm the performance day and choose a ticket. Check whether they can keep track of the date as they move between screens."
+    },
+    "id": {
+      "category": "Situs festival",
+      "scope": [
+        "Situs acara",
+        "Tata letak jadwal",
+        "Navigasi",
+        "Akses tiket"
+      ],
+      "challenge": "Sebelum membeli tiket, pengunjung ingin tahu siapa yang tampil dan kapan. Mereka yang datang untuk satu musisi perlu bisa langsung menemukan daftar penampil.",
+      "solution": "Saya memisahkan tautan daftar penampil dan jadwal dari tombol pembelian tiket. Ilustrasi besar memberi karakter pada festival, sementara navigasi yang ringkas memudahkan pengunjung mencari informasi.",
+      "validation": "Minta pengunjung mencari musisi favorit, memastikan hari tampilnya, lalu memilih tiket. Perhatikan apakah mereka masih bisa memastikan tanggal yang tepat saat berpindah halaman."
+    },
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Folium",
+    "cover": "folium.webp",
+    "en": {
+      "category": "Plant shop",
+      "scope": [
+        "E-commerce UI",
+        "Product catalog",
+        "Plant care guide",
+        "Botanical illustration"
+      ],
+      "challenge": "A first-time plant owner needs to know which plants can thrive in a room with little sunlight.",
+      "solution": "A large botanical illustration introduces the collection. The care guide sits beside the catalog so shoppers can check light and watering needs before choosing.",
+      "validation": "Ask someone to pick a plant for a north-facing room and explain how often they would water it."
+    },
+    "id": {
+      "category": "Toko tanaman",
+      "scope": [
+        "Antarmuka toko online",
+        "Katalog produk",
+        "Panduan perawatan",
+        "Ilustrasi tanaman"
+      ],
+      "challenge": "Pembeli yang baru mulai merawat tanaman perlu tahu jenis yang cocok untuk ruangan dengan sedikit sinar matahari.",
+      "solution": "Ilustrasi tanaman memperkenalkan koleksi. Panduan perawatan berada di sebelah katalog agar pembeli bisa memeriksa kebutuhan cahaya dan air sebelum memilih.",
+      "validation": "Minta pembeli memilih tanaman untuk kamar yang minim cahaya dan menjelaskan seberapa sering mereka akan menyiramnya."
+    },
+    "featured": false,
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Ruang",
+    "cover": "ruang.webp",
+    "en": {
+      "category": "Architecture studio",
+      "scope": [
+        "Portfolio design",
+        "Project gallery",
+        "Archive navigation",
+        "Contact flow"
+      ],
+      "challenge": "Homeowners want to see how a studio approaches residential spaces before arranging a consultation.",
+      "solution": "A wide view of Courtyard House opens the portfolio. Its caption links to the project, while the contact button stays separate from the work archive.",
+      "validation": "Ask visitors to find a house with a private courtyard and show how they would contact the architect."
+    },
+    "id": {
+      "category": "Studio arsitektur",
+      "scope": [
+        "Desain portofolio",
+        "Galeri proyek",
+        "Navigasi arsip",
+        "Alur kontak"
+      ],
+      "challenge": "Calon klien ingin melihat cara studio merancang hunian sebelum menjadwalkan konsultasi.",
+      "solution": "Tampilan lebar Courtyard House membuka portofolio. Nama rumah mengarah ke detail proyek, sementara tombol kontak terpisah dari daftar karya.",
+      "validation": "Minta pengunjung menemukan rumah dengan halaman dalam yang privat lalu menunjukkan cara menghubungi arsiteknya."
+    },
+    "featured": false,
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Echo.fm",
+    "cover": "echo.webp",
+    "en": {
+      "category": "Podcast player",
+      "scope": [
+        "Audio player UI",
+        "Playback controls",
+        "Progress indicator",
+        "Episode layout"
+      ],
+      "challenge": "A listener returning to a long episode wants to recognize the show and resume from the right moment.",
+      "solution": "The episode title and host sit above a playback bar. Elapsed time and total duration appear at opposite ends of the track.",
+      "validation": "Ask a listener to resume the episode at minute twelve and estimate how much listening time remains."
+    },
+    "id": {
+      "category": "Pemutar podcast",
+      "scope": [
+        "Antarmuka pemutar audio",
+        "Kontrol pemutaran",
+        "Indikator durasi",
+        "Tata letak episode"
+      ],
+      "challenge": "Pendengar yang kembali ke episode panjang ingin mengenali episode dan melanjutkan dari bagian terakhir.",
+      "solution": "Judul episode dan nama pembawa acara berada di atas pemutar. Waktu yang sudah berjalan dan durasi total tampil di kedua ujung bilah pemutaran.",
+      "validation": "Minta pendengar melanjutkan episode dari menit kedua belas dan memperkirakan sisa durasinya."
+    },
+    "featured": false,
+    "liveUrl": null,
+    "status": "published"
+  },
+  {
+    "name": "Pedal+",
+    "cover": "pedal.webp",
+    "en": {
+      "category": "Cycling route planner",
+      "scope": [
+        "Route planning",
+        "Map interface",
+        "Route markers",
+        "Ride statistics"
+      ],
+      "challenge": "A cyclist planning a morning ride needs to judge distance and climbing effort before setting off.",
+      "solution": "The route map sits beside the distance and elevation figures. A contrasting marker identifies where the loop starts and ends.",
+      "validation": "Ask a rider to locate the starting point and decide whether the route fits a ride under 25 km."
+    },
+    "id": {
+      "category": "Perencana rute sepeda",
+      "scope": [
+        "Perencanaan rute",
+        "Antarmuka peta",
+        "Penanda rute",
+        "Statistik perjalanan"
+      ],
+      "challenge": "Pesepeda perlu memperkirakan jarak dan beratnya tanjakan sebelum berangkat bersepeda di pagi hari.",
+      "solution": "Peta rute berdampingan dengan informasi jarak dan kenaikan elevasi. Penanda berwarna kontras menunjukkan titik awal sekaligus akhir rute.",
+      "validation": "Minta pesepeda menemukan titik awal dan menentukan apakah rute ini cocok untuk perjalanan di bawah 25 km."
+    },
+    "featured": false,
+    "liveUrl": null,
+    "status": "published"
+  }
+]
